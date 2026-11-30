@@ -1,6 +1,6 @@
 #EXTM3U
 # Other
-#EXTINF:-1 tvg-id="AraTV.ir@SD" tvg-name="Ara (720p)" group-title="Other",Ara (720p)
+#EXTINF:-1 tvg-id="AraTV.ir@SD" tvg-name="Ara (720p)" group-title="Other",Ara (720p) [IR]
 https://ncdn.telewebion.ir/ara/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Energy.ir@SD" tvg-name="Energy (1080p)" group-title="Other",Energy (1080p)
 https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8

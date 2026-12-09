@@ -3,7 +3,8 @@
 # baut die Playlists neu und pusht - aber nur, wenn sich die URL geändert hat.
 # Ausgabe ist leer, wenn nichts zu tun war (für stille Cron-Läufe).
 set -uo pipefail
-cd "$(dirname "$0")/.."
+SCRIPT_PATH=$(readlink -f "$0")
+cd "$(dirname "$SCRIPT_PATH")/.."
 
 NEW=$(python3 scripts/tv3_refresh.py 2>/dev/null) || { echo "TV3-Refresh FEHLER: Seite lieferte keine URL"; exit 0; }
 case "$NEW" in

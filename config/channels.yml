@@ -55,13 +55,16 @@ drop_geo: true
 # VERDRÄNGT die generische Version derselben tvg-id.
 custom:
   # IRIB TV3 und IRIB Varzesh sind bei Telewebion hart geo-blockiert
-  # (alle Varianten, Proxies, IPv6, US-Runner → Segmente 403). Über
-  # adabmedia laufen beide in 720p ohne VPN. ID/group absichtlich gleich
+  # (alle Varianten, Proxies, IPv6, US-Runner → Segmente 403).
+  # TV3: Glwiz-CDN (Session-Token, per scripts/tv3_refresh.py erneuerbar).
+  # Der adabmedia-"tv3test"-Feed zeigt NICHT das TV3-Programm (Talk-Show statt
+  # CL-Fußball, am 09.12.2026 verifiziert) → als TV3-Quelle unbrauchbar.
+  # Varzesh: weiter adabmedia (720p, ohne VPN). ID/group absichtlich gleich
   # gesetzt, damit sie die Kategorie "IRIB National Networks" erben und
   # die gesperrten Telewebion-Einträge verdrängen.
   - name: "IRIB TV3"
     id: "IRIB3.ir"
-    url: "https://cp11.adabmedia.com/hls2/tv3test.m3u8"
+    url: "https://glwizhstb42.glwiz.com/IRIBChannel3HD_HD.m3u8?user=sgls1331106&session=d3b054a78a20a91cb8737f8f4c8149e49ebd05ba9f67b903916a5f43f2d0d4f6e07aaa05ebbb9e01ef59f2cd4b76c6a0&group_id=1331106"
     group: "IRIB National Networks"
     quality: "HD"
   - name: "IRIB Varzesh"

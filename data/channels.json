@@ -23,6 +23,28 @@
  },
  {
   "id": "adel-1",
+  "name": "Adel · رویای زیبای بازگشت!",
+  "label": "Adel · رویای زیبای بازگشت!",
+  "logo": "",
+  "group": "Adel",
+  "language": "fa",
+  "quality": "",
+  "url": "https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Amin/full16.mov",
+  "status": "ok"
+ },
+ {
+  "id": "adel-2",
+  "name": "Highlights: بارسلونا ۲-۱ منچسترسیتی · (Adel)",
+  "label": "Highlights: بارسلونا ۲-۱ منچسترسیتی · (Adel)",
+  "logo": "",
+  "group": "Adel",
+  "language": "fa",
+  "quality": "",
+  "url": "https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/%E2%80%8CBarca-City.mp4",
+  "status": "ok"
+ },
+ {
+  "id": "adel-3",
   "name": "Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)",
   "label": "Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)",
   "logo": "",
@@ -33,7 +55,7 @@
   "status": "ok"
  },
  {
-  "id": "adel-2",
+  "id": "adel-4",
   "name": "Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)",
   "label": "Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)",
   "logo": "",
@@ -44,7 +66,7 @@
   "status": "ok"
  },
  {
-  "id": "adel-3",
+  "id": "adel-5",
   "name": "Highlights: منچستر یونایتد ۳-۲ رم · (Adel)",
   "label": "Highlights: منچستر یونایتد ۳-۲ رم · (Adel)",
   "logo": "",
@@ -55,14 +77,16 @@
   "status": "ok"
  },
  {
-  "id": "adel-4",
-  "name": "Highlights: میلان ۳-۱ اینتر · (Adel)",
-  "label": "Highlights: میلان ۳-۱ اینتر · (Adel)",
-  "logo": "",
-  "group": "Adel",
-  "language": "fa",
-  "quality": "",
-  "url": "https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/milan-inter.mp4",
+  "id": "AraTV.ir",
+  "name": "Ara",
+  "label": "Ara | شبکه آرا",
+  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/AraTV.ir.png",
+  "group": "IRIB National Networks",
+  "language": "fas",
+  "quality": "HD",
+  "url": "https://live-aburayhan1105.telewebion.ir/ek/ara/live/720p/index.m3u8",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -73,9 +97,10 @@
   "group": "IRIB National Networks",
   "language": "fas",
   "quality": "HD",
-  "url": "https://live-aburayhan1113.telewebion.net/na/golkhane/live/720p/index.m3u8",
+  "url": "https://live-aburayhan1102.telewebion.ir/ek/golkhane/live/720p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "iFilmPersian.ir",
@@ -85,7 +110,8 @@
   "group": "IRIB National Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live.presstv.co.uk/hls/ifilmfa_4_482/index.m3u8",
+  "url": "https://live-aburayhan1113.telewebion.ir/ek/ifilm/live/1080p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -98,7 +124,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1103.telewebion.ir/ek/amouzesh/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -110,7 +137,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1104.telewebion.ir/ek/mostanad/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -122,7 +150,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1105.telewebion.ir/ek/namayesh/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -134,7 +163,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1110.telewebion.ir/ek/nasim/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -146,7 +176,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1106.telewebion.ir/ek/ofogh/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -158,7 +189,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1111.telewebion.ir/ek/omid/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -170,7 +202,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1112.telewebion.ir/ek/pooya/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -182,7 +215,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1110.telewebion.ir/ek/quran/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -194,7 +228,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1107.telewebion.ir/ek/salamat/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -206,7 +241,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1105.telewebion.ir/ek/hdtest/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -218,7 +254,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1108.telewebion.ir/ek/tv1/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -229,9 +266,10 @@
   "group": "IRIB National Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1107.telewebion.net/na/tv1plus/live/1080p/index.m3u8",
+  "url": "https://live-aburayhan1107.telewebion.ir/ek/tv1plus/live/1080p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "IRIB2.ir",
@@ -242,7 +280,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1111.telewebion.ir/ek/tv2/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -254,7 +293,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1109.telewebion.ir/ek/tv4/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -266,7 +306,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1108.telewebion.ir/ek/tehran/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -277,8 +318,9 @@
   "group": "IRIB National Networks",
   "language": "fas",
   "quality": "4K",
-  "url": "https://live-aburayhan1111.telewebion.ir/ek/faratar/live/1440p/index.m3u8",
-  "source": "shayanline-all",
+  "url": "https://live-aburayhan1104.telewebion.ir/ek/faratar/live/2160p/index.m3u8",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -289,8 +331,9 @@
   "group": "IRIB National Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "http://185.9.2.18/chid_926/index.m3u8",
-  "source": "shayanline-all",
+  "url": "https://live-aburayhan1111.telewebion.ir/ek/irinn/live/1080p/index.m3u8",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -302,7 +345,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1112.telewebion.ir/ek/irinn2/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -314,7 +358,8 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://live-aburayhan1102.telewebion.ir/na/iribu/live/720p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -325,9 +370,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1109.telewebion.net/ek/abadan/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1105.telewebion.ir/ek/abadan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "AflakTV.ir",
@@ -338,7 +384,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1101.telewebion.ir/ek/aflak/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -350,7 +397,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1101.telewebion.ir/ek/aftab/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -362,7 +410,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1106.telewebion.ir/ek/alborz/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -374,7 +423,8 @@
   "language": "fas;kmz;kur",
   "quality": "SD",
   "url": "https://live-aburayhan1104.telewebion.ir/ek/atrak/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -385,7 +435,8 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1108.telewebion.net/ek/baran/live/1080p/index.m3u8",
+  "url": "https://live-aburayhan1105.telewebion.ir/ek/baran/live/1080p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -397,7 +448,8 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1103.telewebion.net/ek/bushehr/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1108.telewebion.ir/ek/bushehr/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -408,10 +460,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/DenaTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1102.telewebion.net/ek/dena/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1109.telewebion.ir/ek/dena/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "EshraghNetwork.ir",
@@ -422,7 +475,8 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1112.telewebion.ir/ek/eshragh/live/1080p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -433,9 +487,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1107.telewebion.net/ek/fars/live/1080p/index.m3u8",
+  "url": "https://live-aburayhan1113.telewebion.ir/ek/fars/live/1080p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "HamedanTV.ir",
@@ -445,9 +500,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1103.telewebion.net/ek/sina/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1113.telewebion.ir/ek/sina/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "HamoonTV.ir",
@@ -456,10 +512,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/HamoonTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1109.telewebion.net/ek/hamoon/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1112.telewebion.ir/ek/hamoon/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "IlamTV.ir",
@@ -470,7 +527,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1103.telewebion.ir/ek/ilam/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -480,10 +538,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IsfahanTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1106.telewebion.net/ek/esfahan/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1113.telewebion.ir/ek/esfahan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "JahanbinTV.ir",
@@ -493,9 +552,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1101.telewebion.net/ek/jahanbin/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1104.telewebion.ir/ek/jahanbin/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "KermanTV.ir",
@@ -504,10 +564,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/KermanTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1110.telewebion.net/ek/kerman/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1104.telewebion.ir/ek/kerman/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "KhalijeFarsTV.ir",
@@ -517,7 +578,8 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1112.telewebion.net/ek/khalijefars/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1111.telewebion.ir/ek/khalijefars/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -528,10 +590,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/KhavaranTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1101.telewebion.net/ek/khavaran/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1112.telewebion.ir/ek/khavaran/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "KhorasanRazaviTV.ir",
@@ -542,8 +605,9 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live-aburayhan1108.telewebion.ir/ek/khorasanrazavi/live/1080p/index.m3u8",
-  "source": "shayanline-all",
-  "status": "ok"
+  "synthetic_id": false,
+  "source": "shayanline",
+  "status": "http-404"
  },
  {
   "id": "KhozestanTV.ir",
@@ -553,9 +617,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1113.telewebion.net/ek/khoozestan/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1109.telewebion.ir/ek/khoozestan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "KishTV.ir",
@@ -566,7 +631,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1106.telewebion.ir/ek/kish/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -576,10 +642,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/KordestanTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1111.telewebion.net/ek/kordestan/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1104.telewebion.ir/ek/kordestan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "MahabadTV.ir",
@@ -588,10 +655,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/MahabadTV.ir.png",
   "group": "IRIB Provincial Networks",
   "language": "fas",
-  "quality": "FHD",
-  "url": "https://live-aburayhan1108.telewebion.net/ek/mahabad/live/1080p/index.m3u8",
+  "quality": "SD",
+  "url": "https://live-aburayhan1109.telewebion.ir/ek/mahabad/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "MakranTV.ir",
@@ -601,9 +669,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1111.telewebion.net/na/makran/live/1080p/index.m3u8",
+  "url": "https://live-aburayhan1107.telewebion.ir/ek/makran/live/1080p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "NoorTV.ir",
@@ -613,9 +682,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1113.telewebion.net/ek/noor/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1103.telewebion.ir/ek/noor/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "QazvinTV.ir",
@@ -625,7 +695,8 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1104.telewebion.net/ek/qazvin/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1111.telewebion.ir/ek/qazvin/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -638,7 +709,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1111.telewebion.ir/ek/sabalan/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -650,7 +722,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1111.telewebion.ir/ek/sabz/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -661,9 +734,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1102.telewebion.net/ek/sahand/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1102.telewebion.ir/ek/sahand/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "SemnanTV.ir",
@@ -673,9 +747,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1101.telewebion.net/ek/semnan/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1106.telewebion.ir/ek/semnan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "TabarestanTV.ir",
@@ -685,9 +760,10 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1106.telewebion.net/ek/tabarestan/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1105.telewebion.ir/ek/tabarestan/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "WestAzerbaijanTV.ir",
@@ -698,7 +774,8 @@
   "language": "fas;aze;tur;kur;fas",
   "quality": "SD",
   "url": "https://live-aburayhan1107.telewebion.ir/ek/azarbayjangharbi/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -709,7 +786,8 @@
   "group": "IRIB Provincial Networks",
   "language": "fas",
   "quality": "SD",
-  "url": "https://live-aburayhan1104.telewebion.net/ek/taban/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1106.telewebion.ir/ek/taban/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -722,7 +800,8 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live-aburayhan1109.telewebion.ir/ek/zagros/live/576p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -734,8 +813,9 @@
   "language": "ara",
   "quality": "SD",
   "url": "https://live2.alalam.ir/live/Alalam/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "AlKawtharTV.ir",
@@ -745,9 +825,10 @@
   "group": "IRIB International Services",
   "language": "ara",
   "quality": "SD",
-  "url": "https://live-aburayhan1104.telewebion.net/ek/kawthar/live/576p/index.m3u8",
+  "url": "https://live-aburayhan1111.telewebion.ir/na/kawthar/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "HispanTV.ir",
@@ -758,6 +839,7 @@
   "language": "spa",
   "quality": "SD",
   "url": "https://live.presstv.co.uk/hls/hispantv.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -770,6 +852,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://live.presstv.co.uk/hls/ifilm2_4_482/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -782,6 +865,7 @@
   "language": "ara",
   "quality": "SD",
   "url": "https://live.presstv.co.uk/hls/ifilmar_4_482/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -794,6 +878,7 @@
   "language": "eng",
   "quality": "SD",
   "url": "https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -806,20 +891,22 @@
   "language": "fas;eng",
   "quality": "SD",
   "url": "https://ip2stream.iranpress.com/hls/ip2.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "ok"
+  "status": "segment-404"
  },
  {
   "id": "Palestinetv.ir",
   "name": "Palestine TV",
-  "label": "Palestine TV | شبکه فلسطین",
+  "label": "Palestine TV | شبکه فلسطین [IR]",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/Palestinetv.ir.png",
   "group": "IRIB International Services",
   "language": "ara;fas",
   "quality": "HD",
-  "url": "https://live-aburayhan1106.telewebion.net/na/palestine/live/720p/index.m3u8",
+  "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "geo"
  },
  {
   "id": "PressTV.ir",
@@ -830,6 +917,7 @@
   "language": "eng",
   "quality": "HD",
   "url": "https://live.presstv.co.uk/hls/presstv.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -840,46 +928,50 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PressTVFrench.ir.png",
   "group": "IRIB International Services",
   "language": "fra",
-  "quality": "SD",
-  "url": "https://live4.presstv.ir/live/mp4:presstvfr/playlist.m3u8",
+  "quality": "FHD",
+  "url": "https://live4.presstv.ir/live/smil:presstvfr.smil/chunklist_w2004229472_b360000.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
  {
   "id": "SaharAzeri.ir",
   "name": "Sahar TV Azeri",
-  "label": "Sahar TV Azeri | سحر آذری [IR]",
+  "label": "Sahar TV Azeri | سحر آذری",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharAzeri.ir.png",
   "group": "IRIB International Services",
   "language": "aze",
   "quality": "SD",
   "url": "https://s1-cloud.irib.ir/securelive3/saharazarsd/saharazarsd.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "geo"
+  "status": "http-0"
  },
  {
   "id": "SaharBalkan.ir",
   "name": "Sahar TV Balkan",
-  "label": "Sahar TV Balkan | سحر بالکان [IR]",
+  "label": "Sahar TV Balkan | سحر بالکان",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharBalkan.ir.png",
   "group": "IRIB International Services",
   "language": "bos",
   "quality": "SD",
   "url": "https://s1-cloud.irib.ir/securelive3/saharbalksd/saharbalksd.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "geo"
+  "status": "http-0"
  },
  {
   "id": "SaharKurdi.ir",
   "name": "Sahar TV Kurdish",
-  "label": "Sahar TV Kurdish | سحر کردی [IR]",
+  "label": "Sahar TV Kurdish | سحر کردی",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharKurdi.ir.png",
   "group": "IRIB International Services",
   "language": "kur",
   "quality": "SD",
   "url": "https://s1-cloud.irib.ir/securelive3/saharkurdsd/saharkurdsd.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "geo"
+  "status": "http-0"
  },
  {
   "id": "SaharUrdu.ir",
@@ -890,8 +982,9 @@
   "language": "urd",
   "quality": "SD",
   "url": "https://s1-cloud.irib.ir/securelive3/saharurdusd/saharurdusd.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "ok"
+  "status": "http-0"
  },
  {
   "id": "AzadiTV.ir",
@@ -902,6 +995,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://wmtvhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -914,20 +1008,9 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/mobile_wifi_main_hd_abr_v2.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "ChannelOne.us",
-  "name": "Channel One",
-  "label": "Channel One | شبکه یک (لس‌آنجلس)",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/ChannelOne.us.png",
-  "group": "Satellite · News & Current Affairs",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://livestream.5centscdn.com/channelonehd/0d0dd9d8b4933ea5f0a3a9495707c004.sdp/playlist.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "CheshmehOghab.ir",
@@ -938,6 +1021,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://choghls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -950,6 +1034,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://rdejhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -962,6 +1047,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -974,6 +1060,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://gatvhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -986,6 +1073,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -998,6 +1086,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://hls.irannrtv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1010,20 +1099,9 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://streaminglive.co.il:3730/live/raniamranilive.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "IraneAryaeeTV.ir",
-  "name": "Irane Aryaee TV",
-  "label": "Irane Aryaee TV | ایران آریایی",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IraneAryaeeTV.ir.png",
-  "group": "Satellite · News & Current Affairs",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://iranaryai.pahlavimonarchy.online/iranearyaeesd/index.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "IraneFardaTV.uk",
@@ -1034,6 +1112,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://iranefardalive.com/stream/live.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1046,6 +1125,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://irwhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1058,6 +1138,7 @@
   "language": "fas",
   "quality": "",
   "url": "https://tv.irna.ir/live/stream/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1070,6 +1151,7 @@
   "language": "heb",
   "quality": "SD",
   "url": "https://live.pars-israel.com/tmp_hls/iptv/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1082,6 +1164,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://kjhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1094,6 +1177,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://mellihls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1106,6 +1190,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://iptv.mihantv.com/mihantv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1118,6 +1203,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://livestream.5centscdn.com/nahadeazadi/14a66ff6dca989d3a2eb0dc8cdb50892.sdp/chunks.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1130,6 +1216,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://tv.iraniancongress.com/stream/tv.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1142,6 +1229,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://livestream.5centscdn.com/parstvtvweb1/e8ac8f595b3003ea3d22178c05c67593.sdp/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1154,6 +1242,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://pleonhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1166,6 +1255,7 @@
   "language": "fas",
   "quality": "",
   "url": "https://pulsehls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1178,6 +1268,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1190,6 +1281,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://setarehhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1202,6 +1294,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_SHORAI_TV.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1214,20 +1307,9 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://simaytv.akamaized.net/hls/live/a162cb6c-3be1-4e57-87dc-a75a50b3b8d9/simayhls/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "SNNTV.ir",
-  "name": "SNN TV",
-  "label": "SNN TV | اس‌ان‌ان",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SNNTV.ir.png",
-  "group": "Satellite · News & Current Affairs",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://live2.snn.ir/hls/snn2_hd720/index.m3u8",
-  "source": "shayanline",
-  "status": "http-404"
  },
  {
   "id": "VoATVPersian.us",
@@ -1238,6 +1320,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1250,6 +1333,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://zedhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1262,6 +1346,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://fighthls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1273,7 +1358,8 @@
   "group": "Satellite · Sports",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1105.telewebion.net/ek/sport1/live/108050p/index.m3u8",
+  "url": "https://live-aburayhan1105.telewebion.ir/ek/sport1/live/108050p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1285,7 +1371,8 @@
   "group": "Satellite · Sports",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1112.telewebion.net/ek/sport2/live/108050p/index.m3u8",
+  "url": "https://live-aburayhan1103.telewebion.ir/ek/sport2/live/108050p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1297,7 +1384,8 @@
   "group": "Satellite · Sports",
   "language": "fas",
   "quality": "FHD",
-  "url": "https://live-aburayhan1113.telewebion.net/ek/sport3/live/108050p/index.m3u8",
+  "url": "https://live-aburayhan1110.telewebion.ir/ek/sport3/live/108050p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1310,6 +1398,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.247box.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1322,6 +1411,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://familyhls.4utv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1334,6 +1424,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.4utv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1346,6 +1437,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://afrafhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1358,6 +1450,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://araxhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1368,8 +1461,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/AVAFamily.ir.png",
   "group": "Satellite · Film & Series",
   "language": "fas",
-  "quality": "SD",
+  "quality": "FHD",
   "url": "https://familyhls.avatv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1382,20 +1476,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://avaserieshls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "BravoFarsiTV.ir",
-  "name": "Bravo Farsi TV",
-  "label": "Bravo Farsi TV | براوو فارسی",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/BravoFarsiTV.ir.png",
-  "group": "Satellite · Film & Series",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://bravoohls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "CafeFilm.ir",
@@ -1406,6 +1489,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://cafefhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1418,6 +1502,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://clshls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1430,6 +1515,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "http-0"
  },
@@ -1442,6 +1528,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://moviethls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1454,32 +1541,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://gcinemahls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "ICCplus.us",
-  "name": "ICC Plus",
-  "label": "ICC Plus | آی‌سی‌سی پلاس",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/ICCplus.us.png",
-  "group": "Satellite · Film & Series",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://icchls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
- },
- {
-  "id": "IranComedy.ir",
-  "name": "Iran Comedy",
-  "label": "Iran Comedy | ایران کمدی",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/IranComedy.ir.png",
-  "group": "Satellite · Film & Series",
-  "language": "fas",
-  "quality": "",
-  "url": "https://iran613hls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "MaahTV.my",
@@ -1490,6 +1554,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.maahtv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1502,6 +1567,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1514,6 +1580,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1526,6 +1593,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://chinahls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1538,6 +1606,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://cinehls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1550,6 +1619,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1562,6 +1632,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1574,6 +1645,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://irhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1586,20 +1658,9 @@
   "language": "fas;kor",
   "quality": "SD",
   "url": "https://korhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "PersianaLatino.fr",
-  "name": "Persiana Latino",
-  "label": "Persiana Latino | پرشیانا لاتین",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaLatino.fr.png",
-  "group": "Satellite · Film & Series",
-  "language": "fas;spa",
-  "quality": "SD",
-  "url": "https://latinohls.persiana.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "PersianaMedical.fr",
@@ -1610,6 +1671,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://phd2hls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1622,6 +1684,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://euhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1634,6 +1697,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://onehls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1646,6 +1710,7 @@
   "language": "fas;tur",
   "quality": "SD",
   "url": "https://turkhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1658,6 +1723,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://slonehls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1670,18 +1736,20 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://sltwohls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
  {
   "id": "TVANava.ir@SD",
-  "name": "TVA Nava",
-  "label": "TVA Nava",
+  "name": "TVA Nava (720p)",
+  "label": "TVA Nava (720p)",
   "logo": "",
   "group": "Satellite · Film & Series",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/nava/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "http-200"
  },
@@ -1694,44 +1762,9 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://arkhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "DatisTV.ir",
-  "name": "Datis TV",
-  "label": "Datis TV | داتیس",
-  "logo": "",
-  "group": "Satellite · General & Variety",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://ronhls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
- },
- {
-  "id": "GEMPixel.tr",
-  "name": "GEM Pixel",
-  "label": "GEM Pixel | جم پیکسل",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/GEMPixel.tr.png",
-  "group": "Satellite · General & Variety",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
- },
- {
-  "id": "HomePlus.ir",
-  "name": "HomePlus",
-  "label": "HomePlus | هوم پلاس",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/HomePlus.ir.png",
-  "group": "Satellite · General & Variety",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://homeplushls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "IranIndependent.us",
@@ -1742,6 +1775,7 @@
   "language": "fas",
   "quality": "",
   "url": "https://mediamtx.elitelatrade.com/live/stream/main_stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1754,6 +1788,20 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://itnhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
+  "source": "shayanline",
+  "status": "ok"
+ },
+ {
+  "id": "KaroonTV.ir",
+  "name": "Karoon TV",
+  "label": "Karoon TV | کارون",
+  "logo": "",
+  "group": "Satellite · General & Variety",
+  "language": "fas",
+  "quality": "SD",
+  "url": "https://live-aburayhan1113.telewebion.ir/ek/karoon/live/576p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1766,6 +1814,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://radio.khatereh.online:5443/LiveApp/streams/jWF37YKCgZ0FSYTR863687974499636.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1778,20 +1827,9 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://mtchls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "NavidTV.ir",
-  "name": "Navid TV",
-  "label": "Navid TV | نوید",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/NavidTV.ir.png",
-  "group": "Satellite · General & Variety",
-  "language": "fas",
-  "quality": "",
-  "url": "https://4afghls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "NetTV.us",
@@ -1802,6 +1840,7 @@
   "language": "fas",
   "quality": "",
   "url": "https://nethls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1814,6 +1853,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://stream.novin.live/hls/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1826,6 +1866,7 @@
   "language": "fas;eng",
   "quality": "SD",
   "url": "https://oitnhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1838,20 +1879,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.oxir.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "PersianaReality.fr",
-  "name": "Persiana Reality",
-  "label": "Persiana Reality | پرشیانا ریالیتی",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaReality.fr.png",
-  "group": "Satellite · General & Variety",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://twohls.persiana.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "PorchoonehTV.us",
@@ -1862,8 +1892,9 @@
   "language": "fas",
   "quality": "",
   "url": "http://porchooneh.com/hls/live1/stream1.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "ok"
+  "status": "http-0"
  },
  {
   "id": "RaviTV.us",
@@ -1874,6 +1905,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://hls.ravitv.com/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1886,6 +1918,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://arvhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1896,10 +1929,11 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/TapeshIran.us.png",
   "group": "Satellite · General & Variety",
   "language": "fas",
-  "quality": "",
+  "quality": "FHD",
   "url": "https://iptv.tapesh.tv/tapeshiran/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "ok"
+  "status": "http-404"
  },
  {
   "id": "PBCTapeshTV.us",
@@ -1910,6 +1944,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1921,7 +1956,8 @@
   "group": "Satellite · General & Variety",
   "language": "fas",
   "quality": "HD",
-  "url": "https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8",
+  "url": "https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1932,8 +1968,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/YourTimeTV.ir.png",
   "group": "Satellite · General & Variety",
   "language": "fas",
-  "quality": "SD",
+  "quality": "FHD",
   "url": "https://live.yourtime.tv/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1946,6 +1983,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://toonixhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -1958,18 +1996,20 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://junhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
  {
   "id": "PooyaTVPlus.ir@SD",
-  "name": "Pooya TV Plus",
-  "label": "Pooya TV Plus",
+  "name": "Pooya TV Plus (576p)",
+  "label": "Pooya TV Plus (576p)",
   "logo": "",
   "group": "Satellite · Children",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "http-200"
  },
@@ -1982,20 +2022,9 @@
   "language": "kur;fas",
   "quality": "SD",
   "url": "https://4kuhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "4Music.fr",
-  "name": "4 Music",
-  "label": "4 Music | فور موزیک",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/4Music.fr.png",
-  "group": "Satellite · Music",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://itthls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "AFNTV.ir",
@@ -2006,6 +2035,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2018,6 +2048,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.avang.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2030,6 +2061,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2042,6 +2074,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.navahang.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2054,6 +2087,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://sonhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2066,6 +2100,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://musichls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2078,6 +2113,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://noshls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2090,6 +2126,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://raphls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2102,6 +2139,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://setmixhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2114,6 +2152,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://pmchls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2126,6 +2165,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2136,8 +2176,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/RJTV.us.png",
   "group": "Satellite · Music",
   "language": "fas",
-  "quality": "SD",
+  "quality": "FHD",
   "url": "https://rjtvhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2150,6 +2191,7 @@
   "language": "fas",
   "quality": "",
   "url": "https://hls.sunmusic.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2162,32 +2204,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://t2hls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
- },
- {
-  "id": "CafeTradeTV.ir",
-  "name": "Cafe Trade TV",
-  "label": "Culture & Lifestyle | ماهواره‌ای · مستند، فرهنگ و سبک زندگی\" tvg-language=\"fas\" tvg-quality=\"SD\",Cafe Trade TV | کافه ترید",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/CafeTradeTV.ir.png",
-  "group": "Satellite · Factual, Culture & Lifestyle",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://cafetradehls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
- },
- {
-  "id": "EPlanetTV.ir",
-  "name": "E Planet TV",
-  "label": "Culture & Lifestyle | ماهواره‌ای · مستند، فرهنگ و سبک زندگی\" tvg-language=\"fas\" tvg-quality=\"HD\",E Planet TV | ای‌پلنت",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/EPlanetTV.ir.png",
-  "group": "Satellite · Factual, Culture & Lifestyle",
-  "language": "fas",
-  "quality": "HD",
-  "url": "https://eplhls.wns.live/hls/stream.m3u8",
-  "source": "shayanline",
-  "status": "unbekannt"
  },
  {
   "id": "PayamJavanTV.us",
@@ -2198,6 +2217,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2210,6 +2230,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://scihls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2222,6 +2243,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://podhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2234,6 +2256,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2246,6 +2269,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://voyhls.persiana.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2258,8 +2282,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.tmtv.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "AlWilayah.ir",
@@ -2270,6 +2295,7 @@
   "language": "ara",
   "quality": "SD",
   "url": "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2282,6 +2308,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://iptv.almahditv.com/almahditv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2294,6 +2321,7 @@
   "language": "ara",
   "quality": "SD",
   "url": "https://live.asil.tv/asiltv/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2306,6 +2334,7 @@
   "language": "ara",
   "quality": "FHD",
   "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2318,7 +2347,8 @@
   "language": "ara;fas",
   "quality": "HD",
   "url": "https://live-aburayhan1108.telewebion.ir/na/habib/live/720p/index.m3u8",
-  "source": "shayanline-all",
+  "synthetic_id": false,
+  "source": "shayanline",
   "status": "ok"
  },
  {
@@ -2328,8 +2358,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/HadiTV.uk.png",
   "group": "Religious · Islamic",
   "language": "ara",
-  "quality": "FHD",
+  "quality": "SD",
   "url": "https://bucharest.zeuscdn724.com/lb0/H1/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2342,6 +2373,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live.imamhossaintv.com/live/ih1.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2354,6 +2386,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://live.imamhossaintv.com/live/ih6.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2365,9 +2398,10 @@
   "group": "Religious · Islamic",
   "language": "fas",
   "quality": "HD",
-  "url": "https://live-aburayhan1101.telewebion.net/na/labbayk/live/720p/index.m3u8",
+  "url": "https://live-aburayhan1108.telewebion.ir/ek/labbayk/live/720p/index.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "MarjaeyatTVPersian.iq",
@@ -2378,6 +2412,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2390,6 +2425,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2402,6 +2438,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.keshishhamid.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2413,7 +2450,8 @@
   "group": "Religious · Islamic",
   "language": "fas",
   "quality": "HD",
-  "url": "https://tgn.bozztv.com/cus01/ucur1/Payvand/playlist.m3u8",
+  "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2426,6 +2464,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2438,20 +2477,9 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://live-aburayhan1112.telewebion.ir/ek/razavi/live/720p/index.m3u8",
-  "source": "shayanline-all",
-  "status": "ok"
- },
- {
-  "id": "Tekyemadahi.ir",
-  "name": "Tekye Madahi",
-  "label": "Tekye Madahi | تکیه مداحی",
-  "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/Tekyemadahi.ir.png",
-  "group": "Religious · Islamic",
-  "language": "fas",
-  "quality": "SD",
-  "url": "https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-404"
+  "status": "ok"
  },
  {
   "id": "VelayatTV.ir",
@@ -2460,8 +2488,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/VelayatTV.ir.png",
   "group": "Religious · Islamic",
   "language": "fas",
-  "quality": "HD",
-  "url": "https://live-aburayhan1109.telewebion.net/ek/velayat/live/720p/index.m3u8",
+  "quality": "SD",
+  "url": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "http-404"
  },
@@ -2474,6 +2503,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://nl.livekadeh.com/hls2/velayattv.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2486,6 +2516,7 @@
   "language": "fas;heb",
   "quality": "SD",
   "url": "https://derakhtzhls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2498,6 +2529,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://icnet1hls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2510,6 +2542,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://icnet2hls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2522,6 +2555,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://ic3hls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2532,8 +2566,9 @@
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/KalemehTV.uk.png",
   "group": "Religious · Christian",
   "language": "fas",
-  "quality": "HD",
+  "quality": "FHD",
   "url": "https://player.kalemeh.tv/live/ngrp:kalemeh_all/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2546,6 +2581,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "https://cdn3.wowza.com/5/aVJETlF0UFdmYTFu/LWPP/ngrp:persia.stream_all/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2558,6 +2594,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://5ad386ff92705.streamlock.net/live_transcodermh/ngrp:mohabat.stream_all/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2570,6 +2607,7 @@
   "language": "fas;eng",
   "quality": "HD",
   "url": "https://livestream.5centscdn.com/pwocchurchweb1/cebac1e921182acff008ab1222f0c916.sdp/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2582,8 +2620,9 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.rahenejat.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
-  "status": "unbekannt"
+  "status": "ok"
  },
  {
   "id": "Sat7Pars.cy",
@@ -2594,6 +2633,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://sat7phls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2606,6 +2646,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://sh7hls.wns.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2618,6 +2659,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.nejat.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2630,6 +2672,7 @@
   "language": "fas",
   "quality": "SD",
   "url": "https://hls.erfanhalgheh.live/hls/stream.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2642,6 +2685,7 @@
   "language": "fas",
   "quality": "FHD",
   "url": "https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2654,6 +2698,7 @@
   "language": "fas",
   "quality": "HD",
   "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
@@ -2666,30 +2711,20 @@
   "language": "far",
   "quality": "FHD",
   "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
+  "synthetic_id": false,
   "source": "shayanline",
   "status": "ok"
  },
  {
-  "id": "AraTV.ir@SD",
-  "name": "Ara",
-  "label": "Ara [IR]",
-  "logo": "",
-  "group": "Other",
-  "language": "",
-  "quality": "",
-  "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
-  "source": "iptv-org",
-  "status": "geo"
- },
- {
   "id": "Energy.ir@SD",
-  "name": "Energy",
-  "label": "Energy",
+  "name": "Energy (1080p)",
+  "label": "Energy (1080p)",
   "logo": "",
   "group": "Other",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "http-200"
  },
@@ -2702,6 +2737,7 @@
   "language": "",
   "quality": "",
   "url": "https://northtelecom.b-cdn.net/hodhodtv.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "geo"
  },
@@ -2714,54 +2750,85 @@
   "language": "",
   "quality": "",
   "url": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "kein-segment"
  },
  {
-  "id": "nesfejahan",
-  "name": "Nesfejahan",
-  "label": "Nesfejahan [IR]",
+  "id": "nesfejahan-720p",
+  "name": "Nesfejahan (720p)",
+  "label": "Nesfejahan (720p) [IR]",
   "logo": "",
   "group": "Other",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/nesfejahan/live/playlist.m3u8",
+  "synthetic_id": true,
   "source": "iptv-org",
   "status": "geo"
  },
  {
   "id": "SarbedaranTV.ir@SD",
-  "name": "Sarbedaran",
-  "label": "Sarbedaran",
+  "name": "Sarbedaran (720p)",
+  "label": "Sarbedaran (720p)",
   "logo": "",
   "group": "Other",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "http-200"
  },
  {
   "id": "SepehrTV.ir@SD",
-  "name": "Sepehr",
-  "label": "Sepehr",
+  "name": "Sepehr (720p)",
+  "label": "Sepehr (720p)",
   "logo": "",
   "group": "Other",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8",
+  "synthetic_id": false,
   "source": "iptv-org",
   "status": "http-200"
  },
  {
-  "id": "tv1-plus-not-24-7",
-  "name": "TV1 Plus [Not 24/7]",
-  "label": "TV1 Plus [Not 24/7] [IR]",
+  "id": "SNNTV.ir@SD",
+  "name": "SNN TV [Not 24/7]",
+  "label": "SNN TV [Not 24/7]",
+  "logo": "",
+  "group": "Other",
+  "language": "",
+  "quality": "",
+  "url": "https://live2.snn.ir/hls/snn2_hd720/index.m3u8",
+  "synthetic_id": false,
+  "source": "iptv-org",
+  "status": "http-404"
+ },
+ {
+  "id": "Tekyemadahi.ir@SD",
+  "name": "Tekyemadahi",
+  "label": "Tekyemadahi",
+  "logo": "",
+  "group": "Other",
+  "language": "",
+  "quality": "",
+  "url": "https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8",
+  "synthetic_id": false,
+  "source": "iptv-org",
+  "status": "http-404"
+ },
+ {
+  "id": "tv1-plus-1080p-not-24-7",
+  "name": "TV1 Plus (1080p) [Not 24/7]",
+  "label": "TV1 Plus (1080p) [Not 24/7] [IR]",
   "logo": "",
   "group": "Other",
   "language": "",
   "quality": "",
   "url": "https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8",
+  "synthetic_id": true,
   "source": "iptv-org",
   "status": "geo"
  }

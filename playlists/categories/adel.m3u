@@ -1,10 +1,12 @@
 #EXTM3U
 # Adel
-#EXTINF:-1 tvg-id="adel-1" tvg-name="Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)" group-title="Adel" tvg-language="fa",Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)
+#EXTINF:-1 tvg-id="adel-1" tvg-name="Adel · رویای زیبای بازگشت!" group-title="Adel" tvg-language="fa",Adel · رویای زیبای بازگشت!
+https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Amin/full16.mov
+#EXTINF:-1 tvg-id="adel-2" tvg-name="Highlights: بارسلونا ۲-۱ منچسترسیتی · (Adel)" group-title="Adel" tvg-language="fa",Highlights: بارسلونا ۲-۱ منچسترسیتی · (Adel)
+https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/%E2%80%8CBarca-City.mp4
+#EXTINF:-1 tvg-id="adel-3" tvg-name="Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)" group-title="Adel" tvg-language="fa",Highlights: آرسنال ۲-۲ منچسترسیتی · (Adel)
 https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/arsenal-mancity.mp4
-#EXTINF:-1 tvg-id="adel-2" tvg-name="Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)" group-title="Adel" tvg-language="fa",Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)
+#EXTINF:-1 tvg-id="adel-4" tvg-name="Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)" group-title="Adel" tvg-language="fa",Highlights: لیورپول ۴-۰ منچستر یونایتد · (Adel)
 https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/ManU-liver.mp4
-#EXTINF:-1 tvg-id="adel-3" tvg-name="Highlights: منچستر یونایتد ۳-۲ رم · (Adel)" group-title="Adel" tvg-language="fa",Highlights: منچستر یونایتد ۳-۲ رم · (Adel)
+#EXTINF:-1 tvg-id="adel-5" tvg-name="Highlights: منچستر یونایتد ۳-۲ رم · (Adel)" group-title="Adel" tvg-language="fa",Highlights: منچستر یونایتد ۳-۲ رم · (Adel)
 https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/manu-roma.mp4
-#EXTINF:-1 tvg-id="adel-4" tvg-name="Highlights: میلان ۳-۱ اینتر · (Adel)" group-title="Adel" tvg-language="fa",Highlights: میلان ۳-۱ اینتر · (Adel)
-https://s3.ir-thr-at1.arvanstorage.ir/site-videos/Hossein/milan-inter.mp4

@@ -607,7 +607,7 @@
   "url": "https://live-aburayhan1108.telewebion.ir/ek/khorasanrazavi/live/1080p/index.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-404"
+  "status": "ok"
  },
  {
   "id": "KhozestanTV.ir",
@@ -937,7 +937,7 @@
  {
   "id": "SaharAzeri.ir",
   "name": "Sahar TV Azeri",
-  "label": "Sahar TV Azeri | سحر آذری",
+  "label": "Sahar TV Azeri | سحر آذری [IR]",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharAzeri.ir.png",
   "group": "IRIB International Services",
   "language": "aze",
@@ -945,12 +945,12 @@
   "url": "https://s1-cloud.irib.ir/securelive3/saharazarsd/saharazarsd.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-0"
+  "status": "geo"
  },
  {
   "id": "SaharBalkan.ir",
   "name": "Sahar TV Balkan",
-  "label": "Sahar TV Balkan | سحر بالکان",
+  "label": "Sahar TV Balkan | سحر بالکان [IR]",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharBalkan.ir.png",
   "group": "IRIB International Services",
   "language": "bos",
@@ -958,12 +958,12 @@
   "url": "https://s1-cloud.irib.ir/securelive3/saharbalksd/saharbalksd.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-0"
+  "status": "geo"
  },
  {
   "id": "SaharKurdi.ir",
   "name": "Sahar TV Kurdish",
-  "label": "Sahar TV Kurdish | سحر کردی",
+  "label": "Sahar TV Kurdish | سحر کردی [IR]",
   "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharKurdi.ir.png",
   "group": "IRIB International Services",
   "language": "kur",
@@ -971,7 +971,7 @@
   "url": "https://s1-cloud.irib.ir/securelive3/saharkurdsd/saharkurdsd.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-0"
+  "status": "geo"
  },
  {
   "id": "SaharUrdu.ir",
@@ -984,7 +984,7 @@
   "url": "https://s1-cloud.irib.ir/securelive3/saharurdusd/saharurdusd.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-0"
+  "status": "ok"
  },
  {
   "id": "AzadiTV.ir",
@@ -1894,7 +1894,7 @@
   "url": "http://porchooneh.com/hls/live1/stream1.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-0"
+  "status": "ok"
  },
  {
   "id": "RaviTV.us",
@@ -1933,7 +1933,7 @@
   "url": "https://iptv.tapesh.tv/tapeshiran/playlist.m3u8",
   "synthetic_id": false,
   "source": "shayanline",
-  "status": "http-404"
+  "status": "ok"
  },
  {
   "id": "PBCTapeshTV.us",

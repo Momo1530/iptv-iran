@@ -1,7 +1,7 @@
 #EXTM3U
 # Deine IPTV — ohne geo-blockierte Sender
 #EXTINF:-1 tvg-id="IRIB3.ir" tvg-name="IRIB TV3" group-title="IRIB National Networks" tvg-quality="HD",IRIB TV3
-https://glwizhstb42.glwiz.com/IRIBChannel3HD_HD.m3u8?user=sgls1331106&session=d3b054a78a20a91cb8737f8f4c8149e49ebd05ba9f67b903916a5f43f2d0d4f6e07aaa05ebbb9e01ef59f2cd4b76c6a0&group_id=1331106
+https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
 #EXTINF:-1 tvg-id="VarzeshTV.ir" tvg-name="IRIB Varzesh" group-title="IRIB National Networks" tvg-quality="HD",IRIB Varzesh
 https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
 #EXTINF:-1 tvg-id="adel-1" tvg-name="Adel · رویای زیبای بازگشت!" group-title="Adel" tvg-language="fa",Adel · رویای زیبای بازگشت!
